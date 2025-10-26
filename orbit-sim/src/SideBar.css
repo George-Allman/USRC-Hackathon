@@ -1,0 +1,44 @@
+.button-container {
+  display: flex;
+  justify-content: center;
+  border-bottom: 2px solid #ddd; /* optional separator */
+  width: 300px;
+  margin: 50px auto;
+}
+
+.tab-button {
+  flex: 1;
+  padding: 12px 0;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  position: relative;
+  color: #333;
+  transition: color 0.2s;
+}
+
+.tab-button:hover {
+  color: #666;
+}
+
+.tab-button.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: gold;
+  border-radius: 2px;
+}
+
+.sidebar {
+  width: 300px;
+  background-color: rgba(0, 0, 0, 0.85);
+  margin-right: 10px; /* creates a small gap */
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  box-sizing: border-box;
+}
